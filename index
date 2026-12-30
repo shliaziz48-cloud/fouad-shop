@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOUAD SHOP | المتجر الرسمي</title>
+<style>
+:root{--navy:#101d35;--gold:#c6a45b;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f7f7;color:var(--navy)}
+header{background:var(--navy);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:bold;letter-spacing:2px}
+.logo span{color:var(--gold)}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{background:linear-gradient(120deg,#101d35,#253858);color:white;text-align:center;padding:75px 15px}
+.hero h1{font-size:38px;margin:0 0 15px}
+.hero p{color:#ddd;line-height:1.8}
+.btn{background:var(--gold);color:#101d35;padding:12px 24px;border:0;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.container{max-width:1100px;margin:40px auto;padding:0 18px}
+.section-title{text-align:center;margin-bottom:28px}
+.section-title h2{font-size:27px}
+.section-title span{color:var(--gold)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}
+input,select{padding:12px;border:1px solid #ddd;border-radius:5px;font-size:15px}
+.tools input{flex:1;min-width:180px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.product{background:white;border-radius:10px;overflow:hidden;box-shadow:0 3px 15px #0000000b}
+.product img{width:100%;height:190px;object-fit:cover;background:#eee}
+.product-info{padding:16px}
+.product h3{margin:0 0 10px}
+.price{color:#a17c32;font-size:20px;font-weight:bold;margin:12px 0}
+.product button{width:100%}
+.cart{background:white;padding:22px;border-radius:10px;margin-top:40px}
+.cart-item{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee}
+.cart-item button{border:0;background:#eee;padding:5px 10px;cursor:pointer}
+.total{font-size:21px;font-weight:bold;margin:20px 0}
+.checkout{display:grid;gap:12px;max-width:500px;margin-top:20px}
+.checkout input{width:100%}
+footer{background:var(--navy);color:white;text-align:center;padding:30px;margin-top:50px}
+footer span{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">FOUAD <span>SHOP</span></div>
+ <nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#products">المنتجات</a>
+  <a href="#cart">السلة 🛒 <b id="count">0</b></a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <h1>مرحباً بك في FOUAD SHOP</h1>
+ <p>اكتشف منتجات مختارة بعناية، تسوّق بسهولة وثقة.</p>
+ <a class="btn" href="#products">اكتشف المنتجات</a>
+</section>
+
+<main class="container">
+ <section id="products">
+  <div class="section-title">
+   <h2>منتجات <span>المتجر</span></h2>
+   <p>اختار المنتج اللي عجبك وزيدو للسلة.</p>
+  </div>
+  <div class="tools">
+   <input id="search" placeholder="قلب على منتج..." oninput="renderProducts()">
+   <select id="category" onchange="renderProducts()">
+    <option value="">جميع الأصناف</option>
+    <option value="إلكترونيات">إلكترونيات</option>
+    <option value="إكسسوارات">إكسسوارات</option>
+    <option value="منزل">المنزل</option>
+   </select>
+  </div>
+  <div class="products" id="productsList"></div>
+ </section>
+
+ <section class="cart" id="cart">
+  <div class="section-title"><h2>سلة <span>المشتريات</span></h2></div>
+  <div id="cartItems">السلة فارغة حالياً.</div>
+  <div class="total">المجموع: <span id="total">0</span> DH</div>
+  <h3>معلومات التوصيل</h3>
+  <div class="checkout">
+   <input id="customer" placeholder="الاسم الكامل">
+   <input id="phone" type="tel" placeholder="رقم الهاتف">
+   <input id="city" placeholder="المدينة">
+   <input id="address" placeholder="العنوان بالتفصيل">
+   <button class="btn" onclick="order()">تأكيد الطلب عبر WhatsApp</button>
+  </div>
+  <p style="color:#777;font-size:13px">الدفع عند الاستلام - سيتم تأكيد الطلب عبر WhatsApp.</p>
+ </section>
+</main>
+
+<footer>
+ <div class="logo">FOUAD <span>SHOP</span></div>
+ <p>الجودة والثقة في كل طلب.</p>
+ <p>© 2026 FOUAD SHOP - جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+const products=[
+ {id:1,name:"سماعات لاسلكية",category:"إلكترونيات",price:149,image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"},
+ {id:2,name:"ساعة أنيقة",category:"إكسسوارات",price:199,image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"},
+ {id:3,name:"مصباح منزلي",category:"منزل",price:99,image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"},
+ {id:4,name:"حقيبة عصرية",category:"إكسسوارات",price:179,image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"}
+];
+
+let cart=JSON.parse(localStorage.getItem("fouadCart")||"[]");
+
+function renderProducts(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const cat=document.getElementById("category").value;
+ const filtered=products.filter(p=>p.name.toLowerCase().includes(q)&&(!cat||p.category===cat));
+ document.getElementById("productsList").innerHTML=filtered.map(p=>`
+ <article class="product">
+  <img src="${p.image}" alt="${p.name}">
+  <div class="product-info">
+   <small>${p.category}</small>
+   <h3>${p.name}</h3>
+   <div class="price">${p.price} DH</div>
+   <button class="btn" onclick="addToCart(${p.id})">أضف إلى السلة</button>
+  </div>
+ </article>`).join("")||"لا توجد منتجات مطابقة.";
+}
+
+function saveCart(){
+ localStorage.setItem("fouadCart",JSON.stringify(cart));
+ renderCart();
+}
+
+function addToCart(id){
+ const item=cart.find(x=>x.id===id);
+ if(item)item.qty++;
+ else cart.push({id,qty:1});
+ saveCart();
+}
+
+function removeItem(id){
+ cart=cart.filter(x=>x.id!==id);
+ saveCart();
+}
+
+function renderCart(){
+ const box=document.getElementById("cartItems");
+ document.getElementById("count").textContent=cart.reduce((s,x)=>s+x.qty,0);
+ if(!cart.length){box.textContent="السلة فارغة حالياً.";}
+ else{
+  box.innerHTML=cart.map(x=>{
+   const p=products.find(y=>y.id===x.id);
+   return `<div class="cart-item">
+   <span>${p.name} × ${x.qty}</span>
+   <span>${p.price*x.qty} DH <button onclick="removeItem(${x.id})">حذف</button></span>
+   </div>`;
+  }).join("");
+ }
+ document.getElementById("total").textContent=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
+}
+
+function order(){
+ if(!cart.length)return alert("السلة فارغة!");
+ const name=document.getElementById("customer").value.trim();
+ const phone=document.getElementById("phone").value.trim();
+ const city=document.getElementById("city").value.trim();
+ const address=document.getElementById("address").value.trim();
+ if(!name||!phone||!city||!address)return alert("عافاك عمر جميع معلومات التوصيل.");
+
+ const lines=cart.map(x=>{
+  const p=products.find(y=>y.id===x.id);
+  return `${p.name} × ${x.qty} = ${p.price*x.qty} DH`;
+ }).join("\n");
+ const total=document.getElementById("total").textContent;
+ const message=`طلب جديد من FOUAD SHOP\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالعنوان: ${address}\n\nالمنتجات:\n${lines}\n\nالمجموع: ${total} DH\nالدفع عند الاستلام`;
+ const whatsappNumber="212789336412";
+ window.open("https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message),"_blank");
+}
+
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
