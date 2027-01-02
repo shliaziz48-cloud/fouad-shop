@@ -1,182 +1,65 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FOUAD SHOP | المتجر الرسمي</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOUAD SHOP — Fashion for Everyone</title>
 <style>
-:root{--navy:#101d35;--gold:#c6a45b;--white:#fff}
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f7f7;color:var(--navy)}
-header{background:var(--navy);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:25px;font-weight:bold;letter-spacing:2px}
-.logo span{color:var(--gold)}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{background:linear-gradient(120deg,#101d35,#253858);color:white;text-align:center;padding:75px 15px}
-.hero h1{font-size:38px;margin:0 0 15px}
-.hero p{color:#ddd;line-height:1.8}
-.btn{background:var(--gold);color:#101d35;padding:12px 24px;border:0;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-.container{max-width:1100px;margin:40px auto;padding:0 18px}
-.section-title{text-align:center;margin-bottom:28px}
-.section-title h2{font-size:27px}
-.section-title span{color:var(--gold)}
-.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}
-input,select{padding:12px;border:1px solid #ddd;border-radius:5px;font-size:15px}
-.tools input{flex:1;min-width:180px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.product{background:white;border-radius:10px;overflow:hidden;box-shadow:0 3px 15px #0000000b}
-.product img{width:100%;height:190px;object-fit:cover;background:#eee}
-.product-info{padding:16px}
-.product h3{margin:0 0 10px}
-.price{color:#a17c32;font-size:20px;font-weight:bold;margin:12px 0}
-.product button{width:100%}
-.cart{background:white;padding:22px;border-radius:10px;margin-top:40px}
-.cart-item{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee}
-.cart-item button{border:0;background:#eee;padding:5px 10px;cursor:pointer}
-.total{font-size:21px;font-weight:bold;margin:20px 0}
-.checkout{display:grid;gap:12px;max-width:500px;margin-top:20px}
-.checkout input{width:100%}
-footer{background:var(--navy);color:white;text-align:center;padding:30px;margin-top:50px}
-footer span{color:var(--gold)}
-</style>
-</head>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--ink:#171717;--muted:#777;--paper:#fffdf9;--pink:#ff4f87;--orange:#ff8a35;--lime:#d9f36a;--purple:#7755dc;--line:#ece8e1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Cairo',sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.top{background:var(--ink);color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:.4px}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffdf9ed;backdrop-filter:blur(12px);z-index:5}.logo{font-weight:900;font-size:25px;letter-spacing:-1.5px}.logo span{color:var(--pink)}.navlinks{display:flex;gap:25px}.navlinks a{color:inherit;text-decoration:none;font-size:14px;font-weight:700}.actions{display:flex;gap:9px;align-items:center}.iconbtn,.lang{background:white;border:1px solid var(--line);padding:10px 13px;border-radius:30px;font-weight:700}.hero{margin:25px 5% 48px;background:#f7e8e8;border-radius:26px;min-height:440px;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;position:relative}.heroText{padding:7% 9%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.eyebrow{background:var(--lime);border-radius:30px;padding:8px 14px;font-size:11px;font-weight:900;letter-spacing:1px}.hero h1{font-size:clamp(42px,6vw,78px);line-height:.98;letter-spacing:-4px;margin:22px 0 14px;max-width:550px}.hero h1 em{font-style:normal;color:var(--pink)}.hero p{color:#60585a;max-width:390px;line-height:1.8}.primary{background:var(--ink);color:white;padding:14px 22px;border-radius:30px;font-weight:800;margin-top:14px}.heroArt{position:relative;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f9b4c6,#ffc47d)}.heroArt img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.sticker{position:absolute;background:var(--lime);width:110px;height:110px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;transform:rotate(12deg);right:8%;top:9%;z-index:1}.section{padding:0 6%;margin:50px 0}.sectionHead{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}.sectionHead h2{font-size:32px;letter-spacing:-1.4px;margin:0}.sectionHead p{color:var(--muted);margin:5px 0}.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cat{height:180px;border-radius:18px;padding:23px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.cat:nth-child(1){background:#e6edc8}.cat:nth-child(2){background:#f8dce5}.cat:nth-child(3){background:#e4ddfa}.cat b{font-size:25px;z-index:1}.cat small{font-weight:800;z-index:1}.cat .emoji{position:absolute;font-size:90px;right:55%;bottom:-10px;transform:rotate(-12deg)}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0 22px}.filter{border:1px solid var(--line);background:white;border-radius:30px;padding:9px 17px;font-weight:700}.filter.active{background:var(--ink);color:white}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.product{min-width:0}.photo{height:270px;border-radius:15px;background:#f1efeb;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;transition:.3s}.product:hover .photo img{transform:scale(1.04)}.tag{position:absolute;top:12px;right:12px;background:white;border-radius:20px;padding:6px 10px;font-size:10px;font-weight:900}.add{position:absolute;bottom:12px;left:12px;background:var(--ink);color:white;width:42px;height:42px;border-radius:50%;font-size:21px}.prodmeta{display:flex;justify-content:space-between;gap:8px;margin-top:12px}.prodmeta h3{font-size:14px;margin:0}.price{font-weight:900;white-space:nowrap}.old{color:#aaa;text-decoration:line-through;font-size:12px;margin-inline-start:5px}.desc{color:var(--muted);font-size:12px;margin:5px 0}.promo{margin:60px 6%;border-radius:22px;background:var(--lime);padding:35px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}.promo h2{font-size:32px;margin:0}.promo p{margin:8px 0 0}.footer{background:#171717;color:white;padding:45px 6%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer p{color:#aaa}.overlay{position:fixed;inset:0;background:#0007;z-index:10;display:none;justify-content:flex-end}.overlay.show{display:flex}.drawer{width:min(470px,100%);height:100%;overflow:auto;background:white;padding:25px}.drawerHead{display:flex;justify-content:space-between;align-items:center}.close{background:#f2f2f2;border-radius:50%;width:38px;height:38px;font-size:20px}.cartrow{display:flex;gap:12px;border-bottom:1px solid var(--line);padding:15px 0}.cartrow img{width:75px;height:85px;object-fit:cover;border-radius:9px}.cartrow input{width:55px;padding:6px;border:1px solid var(--line);border-radius:8px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;font-weight:800}.field input,.field select,.field textarea{padding:12px;border:1px solid #ddd;border-radius:10px;width:100%;background:white}.wide{width:100%;padding:14px;border-radius:12px;background:var(--pink);color:white;font-weight:900;margin-top:10px}.muted{color:var(--muted);font-size:12px}.admin{display:none;padding:35px 5%;min-height:70vh}.admin.show{display:block}.adminbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.adminbar button{padding:10px 16px;border-radius:25px;background:#eee;font-weight:800}.adminbar button.active{background:#171717;color:white}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:15px 0;overflow:auto}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:#f7f5f0;border-radius:12px;padding:18px}.stat strong{font-size:26px;display:block}.admin table{width:100%;border-collapse:collapse;min-width:600px}.admin td,.admin th{text-align:start;padding:12px;border-bottom:1px solid var(--line);font-size:13px}.admin input,.admin select{padding:9px;border:1px solid #ddd;border-radius:8px}.admin .smallbtn{padding:8px 11px;border-radius:8px;background:#eee;margin:2px}.admin .danger{background:#ffe1e8;color:#a00}.empty{text-align:center;padding:35px;color:var(--muted)}.toast{position:fixed;bottom:20px;left:20px;background:#171717;color:white;padding:13px 18px;border-radius:12px;z-index:20;display:none}.toast.show{display:block}
+@media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr}.heroArt{min-height:260px}.products{grid-template-columns:repeat(2,1fr)}.photo{height:230px}.cats{grid-template-columns:1fr}.cat{height:130px}.promo{display:block}.stats{grid-template-columns:1fr}.sectionHead h2{font-size:26px}}
+@media(max-width:430px){.nav{padding:0 4%;height:65px}.logo{font-size:21px}.hero{margin:15px 3% 35px}.hero h1{font-size:48px}.section{padding:0 4%}.photo{height:185px}.products{gap:12px}.prodmeta{display:block}.price{margin-top:5px}}
+</style></head>
 <body>
-
-<header>
- <div class="logo">FOUAD <span>SHOP</span></div>
- <nav>
-  <a href="#home">الرئيسية</a>
-  <a href="#products">المنتجات</a>
-  <a href="#cart">السلة 🛒 <b id="count">0</b></a>
- </nav>
-</header>
-
-<section class="hero" id="home">
- <h1>مرحباً بك في FOUAD SHOP</h1>
- <p>اكتشف منتجات مختارة بعناية، تسوّق بسهولة وثقة.</p>
- <a class="btn" href="#products">اكتشف المنتجات</a>
-</section>
-
-<main class="container">
- <section id="products">
-  <div class="section-title">
-   <h2>منتجات <span>المتجر</span></h2>
-   <p>اختار المنتج اللي عجبك وزيدو للسلة.</p>
-  </div>
-  <div class="tools">
-   <input id="search" placeholder="قلب على منتج..." oninput="renderProducts()">
-   <select id="category" onchange="renderProducts()">
-    <option value="">جميع الأصناف</option>
-    <option value="إلكترونيات">إلكترونيات</option>
-    <option value="إكسسوارات">إكسسوارات</option>
-    <option value="منزل">المنزل</option>
-   </select>
-  </div>
-  <div class="products" id="productsList"></div>
- </section>
-
- <section class="cart" id="cart">
-  <div class="section-title"><h2>سلة <span>المشتريات</span></h2></div>
-  <div id="cartItems">السلة فارغة حالياً.</div>
-  <div class="total">المجموع: <span id="total">0</span> DH</div>
-  <h3>معلومات التوصيل</h3>
-  <div class="checkout">
-   <input id="customer" placeholder="الاسم الكامل">
-   <input id="phone" type="tel" placeholder="رقم الهاتف">
-   <input id="city" placeholder="المدينة">
-   <input id="address" placeholder="العنوان بالتفصيل">
-   <button class="btn" onclick="order()">تأكيد الطلب عبر WhatsApp</button>
-  </div>
-  <p style="color:#777;font-size:13px">الدفع عند الاستلام - سيتم تأكيد الطلب عبر WhatsApp.</p>
- </section>
-</main>
-
-<footer>
- <div class="logo">FOUAD <span>SHOP</span></div>
- <p>الجودة والثقة في كل طلب.</p>
- <p>© 2026 FOUAD SHOP - جميع الحقوق محفوظة</p>
-</footer>
-
+<div class="top" id="announcement">FREE DELIVERY ON ORDERS OVER 500 DH · COD AVAILABLE IN MOROCCO</div>
+<header class="nav"><div class="logo">FOUAD<span>.</span>SHOP</div><nav class="navlinks"><a href="#home" data-i="home">الرئيسية</a><a href="#shop" data-i="shop">المتجر</a><a href="#categories" data-i="categories">الأقسام</a><a href="#footer" data-i="contact">تواصل معنا</a></nav><div class="actions"><select class="lang" id="lang" aria-label="Language"><option value="ar">AR</option><option value="fr">FR</option><option value="en">EN</option></select><button class="iconbtn" onclick="openCart()">🛍 <span id="cartCount">0</span></button><button class="iconbtn" onclick="openAdmin()">⚙</button></div></header>
+<main id="store">
+<section class="hero" id="home"><div class="heroText"><span class="eyebrow" id="heroEyebrow">NEW SEASON · NEW YOU</span><h1 id="heroTitle">ستايلك،<br><em>قواعدك.</em></h1><p id="heroDesc">اكتشف آخر صيحات الموضة للرجال والنساء والأطفال. قطع مختارة باش تكمّل اللوك ديالك.</p><button class="primary" onclick="document.querySelector('#shop').scrollIntoView({behavior:'smooth'})" id="shopNow">تسوق الآن ↗</button></div><div class="heroArt"><div class="sticker">NEW<br>DROP<br>2027</div><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="Fashion collection"></div></section>
+<section class="section" id="categories"><div class="sectionHead"><div><h2 data-i="shopBy">تسوق حسب القسم</h2><p data-i="findLook">لقا اللوك اللي كيشبه ليك</p></div></div><div class="cats"><div class="cat" onclick="setCategory('Men')"><b data-i="men">رجال</b><small>EXPLORE ↗</small><span class="emoji">🧥</span></div><div class="cat" onclick="setCategory('Women')"><b data-i="women">نساء</b><small>EXPLORE ↗</small><span class="emoji">👗</span></div><div class="cat" onclick="setCategory('Kids')"><b data-i="kids">أطفال</b><small>EXPLORE ↗</small><span class="emoji">🧢</span></div></div></section>
+<section class="section" id="shop"><div class="sectionHead"><div><h2 data-i="trending">الأكثر طلباً</h2><p data-i="curated">اختيارات الموسم ليك</p></div><span class="muted" id="productCount"></span></div><div class="filters"><button class="filter active" onclick="setCategory('All',this)" data-i="all">الكل</button><button class="filter" onclick="setCategory('Men',this)" data-i="men">رجال</button><button class="filter" onclick="setCategory('Women',this)" data-i="women">نساء</button><button class="filter" onclick="setCategory('Kids',this)" data-i="kids">أطفال</button><input id="search" placeholder="بحث عن منتج..." oninput="renderProducts()" style="margin-inline-start:auto;padding:9px 14px;border:1px solid #ece8e1;border-radius:30px;max-width:210px"></div><div class="products" id="products"></div></section>
+<section class="promo"><div><h2 data-i="promoTitle">لوك جديد؟ فرصة جديدة.</h2><p data-i="promoDesc">اختار القطع المفضلة عندك وخلي الباقي علينا.</p></div><button class="primary" onclick="document.querySelector('#shop').scrollIntoView({behavior:'smooth'})" data-i="discover">اكتشف المجموعة ↗</button></section></main>
+<section class="admin" id="admin"><div class="sectionHead"><div><h2>FOUAD SHOP / Admin</h2><p class="muted">لوحة إدارة المتجر — تجريبية على هذا المتصفح</p></div><button class="iconbtn" onclick="closeAdmin()">رجوع للمتجر ✕</button></div><div class="stats"><div class="stat"><span>المنتجات</span><strong id="statProducts">0</strong></div><div class="stat"><span>الطلبات</span><strong id="statOrders">0</strong></div><div class="stat"><span>مجموع الطلبات (DH)</span><strong id="statRevenue">0</strong></div></div><div class="adminbar"><button class="active" onclick="adminTab('orders',this)">الطلبات</button><button onclick="adminTab('products',this)">المنتجات</button><button onclick="adminTab('add',this)">+ إضافة منتج</button></div><div class="panel" id="adminContent"></div></section>
+<footer class="footer" id="footer"><div><div class="logo">FOUAD<span style="color:#ff4f87">.</span>SHOP</div><p>Fashion for everyone. Made for your everyday.</p></div><div><b>HELP & CONTACT</b><p>Morocco · Cash on Delivery</p><p>Instagram · WhatsApp</p><p>WhatsApp: +212 789-336412</p></div><div><b>© 2027 FOUAD SHOP</b><p>All rights reserved.</p></div></footer>
+<div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()"><div class="drawer"><div class="drawerHead"><h2 id="cartTitle">سلة المشتريات</h2><button class="close" onclick="closeCart()">×</button></div><div id="cartItems"></div><div id="checkout" style="display:none"><hr><h3 id="checkoutTitle">معلومات التوصيل</h3><div class="field"><label id="nameLabel">الاسم الكامل</label><input id="custName" required></div><div class="field"><label id="phoneLabel">رقم الهاتف</label><input id="custPhone" type="tel" placeholder="06XXXXXXXX" required></div><div class="field"><label id="cityLabel">المدينة</label><input id="custCity" required placeholder="مثال: Fès"></div><div class="field"><label id="addressLabel">العنوان بالتفصيل</label><textarea id="custAddress" rows="2" required></textarea></div><div class="field"><label id="noteLabel">ملاحظة (اختياري)</label><input id="custNote"></div><p class="muted">الدفع نقداً عند استلام الطلب. تأكد من صحة رقم الهاتف والعنوان.</p><button class="wide" onclick="placeOrder()" id="confirmBtn">تأكيد الطلب بالدفع عند الاستلام</button></div><div id="cartTotal" style="font-weight:900;font-size:20px;margin-top:18px"></div><button class="wide" id="checkoutBtn" onclick="showCheckout()">متابعة الطلب</button></div></div>
+<div class="toast" id="toast"></div>
 <script>
-const products=[
- {id:1,name:"سماعات لاسلكية",category:"إلكترونيات",price:149,image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"},
- {id:2,name:"ساعة أنيقة",category:"إكسسوارات",price:199,image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"},
- {id:3,name:"مصباح منزلي",category:"منزل",price:99,image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"},
- {id:4,name:"حقيبة عصرية",category:"إكسسوارات",price:179,image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"}
+const dict={
+ar:{home:'الرئيسية',shop:'المتجر',categories:'الأقسام',contact:'تواصل معنا',shopBy:'تسوق حسب القسم',findLook:'لقا اللوك اللي كيشبه ليك',men:'رجال',women:'نساء',kids:'أطفال',trending:'الأكثر طلباً',curated:'اختيارات الموسم ليك',all:'الكل',promoTitle:'لوك جديد؟ فرصة جديدة.',promoDesc:'اختار القطع المفضلة عندك وخلي الباقي علينا.',discover:'اكتشف المجموعة ↗',add:'أضف للسلة',empty:'السلة فارغة حالياً',total:'المجموع',continue:'متابعة الطلب',added:'تزاد المنتج للسلة',search:'بحث عن منتج...',orderOk:'توصلنا بطلبك! احتافظ برقم الطلب:',checkout:'معلومات التوصيل'},
+fr:{home:'Accueil',shop:'Boutique',categories:'Catégories',contact:'Contact',shopBy:'Acheter par catégorie',findLook:'Trouvez votre style',men:'Homme',women:'Femme',kids:'Enfant',trending:'Tendances',curated:'Nos sélections de saison',all:'Tout',promoTitle:'Nouveau look, nouvelle énergie.',promoDesc:'Choisissez vos pièces préférées.',discover:'Découvrir ↗',add:'Ajouter',empty:'Votre panier est vide',total:'Total',continue:'Commander',added:'Ajouté au panier',search:'Rechercher...',orderOk:'Commande reçue ! Numéro :',checkout:'Livraison'},
+en:{home:'Home',shop:'Shop',categories:'Categories',contact:'Contact',shopBy:'Shop by category',findLook:'Find your everyday look',men:'Men',women:'Women',kids:'Kids',trending:'Trending now',curated:'Season picks, just for you',all:'All',promoTitle:'New look, new energy.',promoDesc:'Pick your favourites and leave the rest to us.',discover:'Discover collection ↗',add:'Add to bag',empty:'Your bag is empty',total:'Total',continue:'Checkout',added:'Added to bag',search:'Search products...',orderOk:'Order received! Your number:',checkout:'Delivery details'}
+};
+const seed=[
+{id:1,name:{ar:'تيشيرت Essential',fr:'T-shirt Essential',en:'Essential T-shirt'},cat:'Men',price:149,old:199,img:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80',tag:'BEST SELLER'},
+{id:2,name:{ar:'سويت شيرت Urban',fr:'Sweat Urban',en:'Urban Sweatshirt'},cat:'Men',price:229,old:279,img:'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80',tag:'NEW'},
+{id:3,name:{ar:'فستان Soft Mood',fr:'Robe Soft Mood',en:'Soft Mood Dress'},cat:'Women',price:289,old:349,img:'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80',tag:'TRENDING'},
+{id:4,name:{ar:'جاكيت Daily',fr:'Veste Daily',en:'Daily Jacket'},cat:'Women',price:319,old:399,img:'https://images.unsplash.com/photo-1548624149-fc2a5b5b4f0c?auto=format&fit=crop&w=700&q=80',tag:'NEW'},
+{id:5,name:{ar:'طقم Mini Star',fr:'Ensemble Mini Star',en:'Mini Star Set'},cat:'Kids',price:179,old:219,img:'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80',tag:'CUTE'},
+{id:6,name:{ar:'هودي Little Day',fr:'Hoodie Little Day',en:'Little Day Hoodie'},cat:'Kids',price:159,old:199,img:'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80',tag:'NEW'},
+{id:7,name:{ar:'قميص Linen',fr:'Chemise Linen',en:'Linen Shirt'},cat:'Men',price:199,old:249,img:'https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=700&q=80',tag:'ESSENTIAL'},
+{id:8,name:{ar:'حقيبة Mini Chic',fr:'Sac Mini Chic',en:'Mini Chic Bag'},cat:'Women',price:249,old:299,img:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80',tag:'STYLE'}
 ];
-
-let cart=JSON.parse(localStorage.getItem("fouadCart")||"[]");
-
-function renderProducts(){
- const q=document.getElementById("search").value.toLowerCase();
- const cat=document.getElementById("category").value;
- const filtered=products.filter(p=>p.name.toLowerCase().includes(q)&&(!cat||p.category===cat));
- document.getElementById("productsList").innerHTML=filtered.map(p=>`
- <article class="product">
-  <img src="${p.image}" alt="${p.name}">
-  <div class="product-info">
-   <small>${p.category}</small>
-   <h3>${p.name}</h3>
-   <div class="price">${p.price} DH</div>
-   <button class="btn" onclick="addToCart(${p.id})">أضف إلى السلة</button>
-  </div>
- </article>`).join("")||"لا توجد منتجات مطابقة.";
-}
-
-function saveCart(){
- localStorage.setItem("fouadCart",JSON.stringify(cart));
- renderCart();
-}
-
-function addToCart(id){
- const item=cart.find(x=>x.id===id);
- if(item)item.qty++;
- else cart.push({id,qty:1});
- saveCart();
-}
-
-function removeItem(id){
- cart=cart.filter(x=>x.id!==id);
- saveCart();
-}
-
-function renderCart(){
- const box=document.getElementById("cartItems");
- document.getElementById("count").textContent=cart.reduce((s,x)=>s+x.qty,0);
- if(!cart.length){box.textContent="السلة فارغة حالياً.";}
- else{
-  box.innerHTML=cart.map(x=>{
-   const p=products.find(y=>y.id===x.id);
-   return `<div class="cart-item">
-   <span>${p.name} × ${x.qty}</span>
-   <span>${p.price*x.qty} DH <button onclick="removeItem(${x.id})">حذف</button></span>
-   </div>`;
-  }).join("");
- }
- document.getElementById("total").textContent=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
-}
-
-function order(){
- if(!cart.length)return alert("السلة فارغة!");
- const name=document.getElementById("customer").value.trim();
- const phone=document.getElementById("phone").value.trim();
- const city=document.getElementById("city").value.trim();
- const address=document.getElementById("address").value.trim();
- if(!name||!phone||!city||!address)return alert("عافاك عمر جميع معلومات التوصيل.");
-
- const lines=cart.map(x=>{
-  const p=products.find(y=>y.id===x.id);
-  return `${p.name} × ${x.qty} = ${p.price*x.qty} DH`;
- }).join("\n");
- const total=document.getElementById("total").textContent;
- const message=`طلب جديد من FOUAD SHOP\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالعنوان: ${address}\n\nالمنتجات:\n${lines}\n\nالمجموع: ${total} DH\nالدفع عند الاستلام`;
- const whatsappNumber="212789336412";
- window.open("https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message),"_blank");
-}
-
-renderProducts();
-renderCart();
-</script>
-</body>
-</html>
+let products=JSON.parse(localStorage.getItem('fs_products')||'null')||seed;
+let cart=JSON.parse(localStorage.getItem('fs_cart')||'[]'),orders=JSON.parse(localStorage.getItem('fs_orders')||'[]'),category='All',language='ar',aTab='orders';
+const $=id=>document.getElementById(id),save=()=>{localStorage.setItem('fs_products',JSON.stringify(products));localStorage.setItem('fs_cart',JSON.stringify(cart));localStorage.setItem('fs_orders',JSON.stringify(orders))};
+function tr(k){return (dict[language]||dict.ar)[k]||k}
+function nameOf(p){return typeof p.name==='string'?p.name:(p.name[language]||p.name.ar)}
+function setLang(l){language=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('[data-i]').forEach(el=>el.textContent=tr(el.dataset.i));$('search').placeholder=tr('search');$('heroTitle').innerHTML=l==='ar'?'ستايلك،<br><em>قواعدك.</em>':l==='fr'?'Votre style,<br><em>vos règles.</em>':'Your style,<br><em>your rules.</em>';$('heroDesc').textContent=l==='ar'?'اكتشف آخر صيحات الموضة للرجال والنساء والأطفال. قطع مختارة باش تكمّل اللوك ديالك.':l==='fr'?'Découvrez les tendances pour toute la famille.':'Discover the latest fashion for men, women and kids.';$('shopNow').textContent=l==='ar'?'تسوق الآن ↗':l==='fr'?'Acheter ↗':'Shop now ↗';$('cartTitle').textContent=l==='ar'?'سلة المشتريات':l==='fr'?'Votre panier':'Your bag';$('checkoutTitle').textContent=tr('checkout');$('checkoutBtn').textContent=tr('continue');$('lang').value=l;renderProducts();renderCart()}
+function setCategory(c,btn){category=c;document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');else document.querySelectorAll('.filter').forEach(b=>{if(b.textContent===tr(c.toLowerCase()))b.classList.add('active')});renderProducts()}
+function renderProducts(){let q=$('search').value.toLowerCase(),list=products.filter(p=>(category==='All'||p.cat===category)&&nameOf(p).toLowerCase().includes(q));$('productCount').textContent=list.length+' PRODUCTS';$('products').innerHTML=list.map(p=>`<article class="product"><div class="photo"><img src="${p.img}" alt="${nameOf(p)}" loading="lazy"><span class="tag">${p.tag||'FOUAD PICK'}</span><button class="add" onclick="addCart(${p.id})">+</button></div><div class="prodmeta"><h3>${nameOf(p)}</h3><div class="price">${p.price} DH ${p.old?`<span class="old">${p.old} DH</span>`:''}</div></div><p class="desc">${p.cat} · Morocco</p></article>`).join('')||'<div class="empty">No products found.</div>'}
+function addCart(id){let row=cart.find(x=>x.id===id);row?row.qty++:cart.push({id,qty:1});save();renderCart();toast(tr('added'))}
+function renderCart(){let count=cart.reduce((s,x)=>s+x.qty,0);$('cartCount').textContent=count;let rows=cart.map(x=>({...x,p:products.find(p=>p.id===x.id)})).filter(x=>x.p);$('cartItems').innerHTML=rows.length?rows.map(x=>`<div class="cartrow"><img src="${x.p.img}"><div style="flex:1"><b>${nameOf(x.p)}</b><p>${x.p.price} DH</p><input type="number" min="1" value="${x.qty}" onchange="qtyCart(${x.id},this.value)"><button class="smallbtn danger" onclick="removeCart(${x.id})">حذف</button></div></div>`).join(''):`<div class="empty">${tr('empty')} 🛍</div>`;let total=rows.reduce((s,x)=>s+x.p.price*x.qty,0);$('cartTotal').textContent=tr('total')+': '+total+' DH';$('checkoutBtn').style.display=rows.length?'block':'none';$('checkout').style.display='none';}
+function qtyCart(id,v){let r=cart.find(x=>x.id===id);if(r)r.qty=Math.max(1,Number(v)||1);save();renderCart()}
+function removeCart(id){cart=cart.filter(x=>x.id!==id);save();renderCart()}
+function openCart(){$('cartOverlay').classList.add('show');renderCart()}function closeCart(){$('cartOverlay').classList.remove('show')}
+function showCheckout(){if(!cart.length)return;$('checkout').style.display='block';$('checkout').scrollIntoView({behavior:'smooth',block:'start'})}
+function placeOrder(){let name=$('custName').value.trim(),phone=$('custPhone').value.trim(),city=$('custCity').value.trim(),address=$('custAddress').value.trim();if(!name||!phone||!city||!address){toast('عمر جميع المعلومات المطلوبة');return}if(!/^(0|\+212)[5-7]\d{8}$/.test(phone.replace(/\s/g,''))){toast('تأكد من رقم الهاتف المغربي');return}let items=cart.map(x=>{let p=products.find(y=>y.id===x.id);return {name:nameOf(p),price:p.price,qty:x.qty}}),total=items.reduce((s,x)=>s+x.price*x.qty,0),id='FS-'+Date.now().toString().slice(-7);orders.unshift({id,name,phone,city,address,note:$('custNote').value,items,total,status:'جديد',date:new Date().toLocaleString('fr-MA')});cart=[];save();renderCart();$('checkout').style.display='none';toast(tr('orderOk')+' '+id);setTimeout(closeCart,2200)}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2600)}
+function openAdmin(){let pass=prompt('كلمة مرور لوحة التحكم التجريبية:');if(pass===null)return;if(pass!=='0717'){toast('كلمة المرور غير صحيحة');return}$('store').style.display='none';$('admin').classList.add('show');renderAdmin()}
+function closeAdmin(){$('admin').classList.remove('show');$('store').style.display='block';renderProducts()}
+function adminTab(t,btn){aTab=t;document.querySelectorAll('.adminbar button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');renderAdmin()}
+function renderAdmin(){$('statProducts').textContent=products.length;$('statOrders').textContent=orders.length;$('statRevenue').textContent=orders.reduce((s,o)=>s+o.total,0);let c=$('adminContent');if(aTab==='orders'){c.innerHTML='<h3>إدارة الطلبات</h3>'+ (orders.length?`<table><thead><tr><th>رقم</th><th>الزبون</th><th>الهاتف</th><th>المدينة</th><th>المجموع</th><th>الحالة</th></tr></thead><tbody>${orders.map((o,i)=>`<tr><td>${o.id}</td><td>${o.name}<br><small>${o.date}</small></td><td>${o.phone}</td><td>${o.city}</td><td>${o.total} DH</td><td><select onchange="orders[${i}].status=this.value;save()">${['جديد','تأكيد','قيد التجهيز','تم الشحن','تم التسليم','ملغي'].map(s=>`<option ${o.status===s?'selected':''}>${s}</option>`).join('')}</select><button class="smallbtn" onclick="alert('${o.items.map(x=>x.name+' x'+x.qty).join('\\n')}\\nالعنوان: ${o.address}')">التفاصيل</button></td></tr>`).join('')}</tbody></table>`:'<div class="empty">لا توجد طلبات حتى الآن</div>')}else if(aTab==='products'){c.innerHTML='<h3>المنتجات</h3><table><thead><tr><th>المنتج</th><th>القسم</th><th>الثمن</th><th>إجراء</th></tr></thead><tbody>'+products.map(p=>`<tr><td>${nameOf(p)}</td><td>${p.cat}</td><td>${p.price} DH</td><td><button class="smallbtn" onclick="editProduct(${p.id})">تعديل</button><button class="smallbtn danger" onclick="deleteProduct(${p.id})">حذف</button></td></tr>`).join('')+'</tbody></table>'}else{c.innerHTML=`<h3>إضافة منتج جديد</h3><div class="field"><label>الاسم بالعربية</label><input id="pnar"></div><div class="field"><label>Nom en français</label><input id="pnfr"></div><div class="field"><label>Name in English</label><input id="pnen"></div><div class="field"><label>القسم</label><select id="pcat"><option>Men</option><option>Women</option><option>Kids</option></select></div><div class="field"><label>الثمن (DH)</label><input id="pprice" type="number"></div><div class="field"><label>الثمن قبل التخفيض (اختياري)</label><input id="pold" type="number"></div><div class="field"><label>رابط صورة المنتج</label><input id="pimg" placeholder="https://..."></div><button class="wide" onclick="saveProduct()">حفظ المنتج</button>`}}
+function saveProduct(){let ar=$('pnar').value.trim(),fr=$('pnfr').value.trim(),en=$('pnen').value.trim(),price=Number($('pprice').value),img=$('pimg').value.trim();if(!ar||!fr||!en||!price||!img){toast('كمل المعلومات');return}products.unshift({id:Date.now(),name:{ar,fr,en},cat:$('pcat').value,price,old:Number($('pold').value)||null,img,tag:'NEW'});save();aTab='products';renderAdmin();toast('تمت إضافة المنتج')}
+function deleteProduct(id){if(confirm('حذف هذا المنتج؟')){products=products.filter(p=>p.id!==id);cart=cart.filter(x=>x.id!==id);save();renderAdmin()}}
+function editProduct(id){let p=products.find(x=>x.id===id);let price=prompt('الثمن الجديد بالدرهم',p.price);if(price!==null&&Number(price)>0){p.price=Number(price);save();renderAdmin()}}
+$('lang').addEventListener('change',e=>setLang(e.target.value));setLang('ar');renderCart();
+</script></body></html>
